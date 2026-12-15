@@ -41,6 +41,35 @@ efficiency of personalised pricing strategies.
 Team project combining quantitative analysis,
 statistical modelling and business recommendations.
 
+## Key Results
+
+- 33,146 customers
+- 298,314 customer-month observations
+- September 2023 — May 2024
+- Four customer segments
+- ROC AUC: 0.735 with price features
+- Estimated historical fuel contribution: RUB 303.34 million
+- Base-case simulated campaign impact: +RUB 23,110
+  before fixed implementation costs
+
+The campaign impact is a scenario estimate,
+not an experimentally validated result.
+
+## Project Materials
+
+- [R analysis code](analysis/analysis.R)
+- [HTML analytical report](analysis/analysis-report.html)
+- [Project presentation](presentation/project-presentation.pptx)
+- [Analytical report](reports/analytical-report.docx)
+- [Dataset documentation](data/README.md)
+
+## Limitations
+
+- Short customer observation period
+- Price sensitivity estimates are not causal
+- Financial impact requires experimental validation
+- Individual customer scores require further validation
+
 ## Portfolio
 
 [Full project portfolio](https://drive.google.com/drive/folders/1c89Q9ynUqlv40ipCLXgXo0yEnqkPPVit)
